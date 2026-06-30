@@ -1265,11 +1265,11 @@ function ageDays(d) { return Math.floor((Date.now()-new Date(d))/86400000); }
 function freshnessClass(d) { const n=ageDays(d); return n<45?'fresh':n<120?'aging':'stale'; }
 function ageLabel(d) {
   const n=ageDays(d);
-  if (n<1) return "aujourd'hui";
-  if (n<7) return n+'j';
-  if (n<30) return Math.floor(n/7)+'sem';
+  if (n<1) return "today";
+  if (n<7) return n+'d';
+  if (n<30) return Math.floor(n/7)+'w';
   if (n<365) return Math.floor(n/30)+'mo';
-  return Math.floor(n/365)+'an';
+  return Math.floor(n/365)+'yr';
 }
 
 const ROOM_COLORS = {
